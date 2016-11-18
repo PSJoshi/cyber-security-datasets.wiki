@@ -16,4 +16,5 @@
 * NCEI Climate and Weather dataset - https://www.ncdc.noaa.gov/data-access/quick-links
 * Japan cargo/passangers flow - http://nlftp.mlit.go.jp/ksj-e/jpgis/datalist/KsjTmplt-S05-d.html
 * UCI Machine Learning Repository - http://archive.ics.uci.edu/ml/datasets.html
+* Datasets from DataScienceCentral - http://www.datasciencecentral.com/profiles/blogs/great-sensor-datasets-to-prepare-your-next-career-move-in-iot-int
 
